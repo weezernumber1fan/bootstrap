@@ -1,0 +1,81 @@
+:root {
+  --blood: #74070E;
+  --vanilla: #F4E3B2;
+  --drab: #cfd193;
+  --cinereous: #947268;
+  --blackbean: #310E10;
+}
+
+body {
+  background-color: #310E10; /* Black Bean */
+  color: #F4E3B2; /* Vanilla para contraste */
+  font-family: 'Georgia', serif;
+  line-height: 1.7;
+}
+
+header {
+  background-color: var(--blood);
+  color: var(--vanilla);
+  border-bottom: 3px solid var(--cinereous);
+}
+
+.section-title {
+  color: var(--blood);
+  border-left: 4px solid var(--vanilla);
+  padding-left: 10px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+a, .link {
+  color: var(--vanilla);
+}
+a:hover {
+  color: var(--cinereous);
+}
+
+
+form {
+  background-color: var(--drab);
+}
+input.form-control {
+  background-color: var(--blackbean);
+  color: var(--vanilla);
+  border: 1px solid var(--cinereous);
+}
+input::placeholder {
+  color: var(--cinereous);
+}
+.btn-blood {
+  background-color: var(--blood);
+  color: var(--vanilla);
+  border: none;
+}
+.btn-blood:hover {
+  background-color: var(--cinereous);
+}
+
+th {
+  color: var(--vanilla);
+  width: 30%;
+}
+td {
+  color: var(--cinereous);
+}
+
+
+.hover-zoom {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-zoom:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(244, 227, 178, 0.5);
+}
+
+
+footer {
+  background-color: var(--blood);
+  color: var(--vanilla);
+  letter-spacing: 0.5px;
+}
