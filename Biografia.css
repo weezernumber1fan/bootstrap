@@ -1,0 +1,26 @@
+:root {
+    --salmon-pink: #BF897F;
+    --soft-sandstone: #DAC2B2;
+    --pearl: #F7F2E0;
+    --olive-slate: #707B6D;
+    --dark-pewter: #3A3D3A;
+  }
+  
+  body.bg-pearl {
+    background-color: var(--pearl);
+    color: var(--dark-pewter);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .text-salmon { color: var(--salmon-pink); }
+  .text-olive { color: var(--olive-slate); }
+  .bg-soft { background-color: var(--soft-sandstone); }
+  .btn-olive {
+    background-color: var(--olive-slate);
+    color: white;
+    border: none;
+  }
+  .btn-olive:hover {
+    background-color: var(--dark-pewter);
+  }
+  
